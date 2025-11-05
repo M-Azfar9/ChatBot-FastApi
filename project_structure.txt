@@ -1,0 +1,10 @@
+fastapi-project/
+│
+├── app/
+│   ├── routes
+│   ├── static
+│   └── templates
+├── main.py
+├── .env
+├── venv
+
